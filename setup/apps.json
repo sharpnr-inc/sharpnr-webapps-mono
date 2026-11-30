@@ -31,6 +31,12 @@
     },
     { "name": "healthcare", "host": "healthcare.sharpnr.test", "port": 6970 },
     {
+      "name": "webservices",
+      "host": "webservices.sharpnr.test",
+      "port": 6971
+    },
+    { "name": "mason", "host": "mason.sharpnr.test", "port": 6972 },
+    {
       "name": "docs",
       "host": "docs.sharpnr.test",
       "port": 6954,
