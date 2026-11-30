@@ -6,7 +6,7 @@
   "packageManager": "pnpm@11.22.0",
   "scripts": {
     "build": "turbo build",
-    "dev": "turbo dev --concurrency=16",
+    "dev": "turbo dev --concurrency=32",
     "lint": "turbo lint",
     "typecheck": "turbo typecheck",
     "test": "turbo test",
